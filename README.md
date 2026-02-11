@@ -12,6 +12,7 @@
  - Linux
 
 ### 🌱 I am working
+ - AST(Advanced System Technologies - Fullstack developer)
  - MNITI (Moscow Scientific Research Television Institute - Lead engineer)
  - Praktikum by yandex (Review and Author of the tests)
 
