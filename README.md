@@ -17,5 +17,4 @@
  - Praktikum by yandex (Review and Author of the tests)
 
 ### 📫 How to reach me:
- - Twitter: @RomanGerber3
  - Telegram: @romangrbr
